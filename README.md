@@ -18,3 +18,6 @@ _Material UI – UI components and responsive layout
 _Zustand – Lightweight global state management
 _React Query – Data fetching and caching
 _Next.js API Routes – Handling CRUD operations for tasks
+
+<!-- Live link -->
+https://to-do-list-murex-omega.vercel.app/
